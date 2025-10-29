@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  transition: background 0.8s, color 0.8s;
+}
+.light {
+  background: #fafafa;
+  color: #111;
+}
+.hidden { display: none; }
+.fade-in { animation: fade 1s ease forwards; }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.neon-text {
+  color: cyan;
+  text-shadow: 0 0 10px cyan, 0 0 20px cyan;
+}
+.neon-fact {
+  color: yellow;
+  text-shadow: 0 0 8px yellow;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+@keyframes glow {
+  from { opacity: 0.8; text-shadow: 0 0 5px yellow; }
+  to { opacity: 1; text-shadow: 0 0 20px yellow; }
+}
+.typewriter {
+  overflow: hidden;
+  border-right: .15em solid cyan;
+  white-space: nowrap;
+  animation: typing 3s steps(30, end), blink .75s step-end infinite;
+}
+@keyframes typing { from { width: 0; } to { width: 100%; } }
+@keyframes blink { 50% { border-color: transparent; } }
+button {
+  background: transparent;
+  border: 1px solid cyan;
+  color: cyan;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+button:hover {
+  background: cyan;
+  color: #000;
+}
+.logo {
+  width: 120px;
+  margin-top: 10px;
+}
+#loading {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.loader-text { font-size: 24px; color: cyan; }
+.dots::after { content: "..."; animation: dots 1s infinite; }
+@keyframes dots { 0% { content: "."; } 50% { content: ".."; } 100% { content: "..."; } }

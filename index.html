@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovxScripts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loading">
+    <div class="loader-text">Loading<span class="dots">...</span></div>
+  </div>
+
+  <div id="app" class="hidden">
+    <header class="fade-in">
+      <img src="Logo.png" alt="Logo" class="logo" />
+      <h1 class="neon-text">NovxScripts</h1>
+      <button id="themeToggle">🌓</button>
+    </header>
+
+    <main class="fade-in">
+      <h2 class="typewriter">Welcome to NovxScripts</h2>
+      <p>Your modern Roblox script hub with neon style and smooth UI.</p>
+      <div class="controls">
+        <button onclick="window.location.href='settings.html'">⚙️ Settings</button>
+        <button onclick="window.location.href='payment.html'">💳 Payment</button>
+      </div>
+    </main>
+
+    <footer class="fade-in">
+      <p id="funFact" class="neon-fact clickable">💡 Fun Fact: Did you know GitHub can host websites?</p>
+    </footer>
+
+    <audio id="bgMusic" src="bg-music.mp3" loop></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
